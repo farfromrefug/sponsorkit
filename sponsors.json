@@ -87942,7 +87942,7 @@
       }
     },
     "isOneTime": true,
-    "monthlyDollars": 20,
+    "monthlyDollars": -1,
     "privacyLevel": "PUBLIC",
     "tierName": "$20 one time",
     "createdAt": "2026-10-23T07:54:30Z",
